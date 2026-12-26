@@ -1,60 +1,88 @@
-## Hi there 👋
-# Hi, I'm Chaitanya Sai Krishna 👋
+<!-- PROFILE HEADER -->
 
-### Java Backend Developer | Aspiring Software Engineer
+<h1 align="center">Hi 👋, I'm Chaitanya Sai Krishna</h1>
 
-🎓 Computer Science Engineering Student  
-💻 Passionate about Java Backend Development and Problem Solving  
-🚀 Interested in building scalable applications and distributed systems.
+<h3 align="center">🚀 Java Backend Developer | Aspiring Software Engineer</h3>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+%7C+Microservices;DSA+%7C+Problem+Solving;Building+Scalable+Backend+Systems" alt="Typing SVG" />
+</p>
 
-### 👨‍💻 About Me
-
-- 🔭 Working on Java and Spring Boot backend projects.
-- 🌱 Learning Microservices, Apache Kafka, and System Design.
-- 💡 Strong interest in Data Structures and Algorithms.
-- 🎯 Aspiring to become a Software Engineer at a product-based company.
-- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/chaitanya-sai-krishna-gubbala-01775a343/).
+<p align="center">
+  <a href="https://github.com/chaitanyasaikrishnagubbala">
+    <img src="https://komarev.com/ghpvc/?username=chaitanyasaikrishnagubbala&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+  </a>
+</p>
 
 ---
 
-### 🛠️ Technical Skills
+## 👨‍💻 About Me
 
-**Programming Languages**
-
-[![My Skills](https://skillicons.dev/icons?i=java,python,javascript)](https://skillicons.dev)
-
-**Backend Development**
-
-[![My Skills](https://skillicons.dev/icons?i=spring,hibernate)](https://skillicons.dev)
-
-**Databases**
-
-[![My Skills](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
-
-**Tools & Technologies**
-
-[![My Skills](https://skillicons.dev/icons?i=git,github,docker,postman,idea,maven)](https://skillicons.dev)
+- 🎓 Computer Science Engineering Student
+- 💻 Focused on **Java Backend Development**
+- 🌱 Learning **Spring Boot, Microservices, Apache Kafka & System Design**
+- 🧠 Practicing Data Structures and Algorithms
+- 🚀 Interested in scalable applications and distributed systems
+- 🎯 Aspiring Software Engineer at a product-based company
 
 ---
 
-### 📌 Featured Projects
+## 🛠️ Tech Stack
 
-- **Microservices-Based E-Commerce System** – Java, Spring Boot, Spring Cloud, Eureka, API Gateway, OpenFeign.
-- **Movie Ticket Booking System** – Java, Spring Boot, MySQL.
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,javascript" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,hibernate" />
+</p>
+
+**Also working with:** REST APIs, Spring MVC, Spring Data JPA, Microservices, Eureka, API Gateway, OpenFeign, Apache Kafka.
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,idea,maven,vscode" />
+</p>
 
 ---
 
-### 🔗 Connect With Me
+## 🚀 Featured Projects
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chaitanyasaikrishnagubbala)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitanya-sai-krishna-gubbala-01775a343/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Chaitanya_-4123/)
+### 1. Microservices-Based E-Commerce System
+
+**Tech:** Java | Spring Boot | Spring Cloud | Eureka | API Gateway | OpenFeign
+
+- Implemented independent Order and Payment services.
+- Integrated service discovery using Netflix Eureka.
+- Configured API Gateway for centralized routing.
+- Implemented inter-service communication using OpenFeign.
+- Explored order processing and failure handling.
+
+### 2. Movie Ticket Booking System
+
+**Tech:** Java | Spring Boot | MySQL
+
+- Developed backend functionality for movie ticket booking.
+- Implemented REST APIs and database integration.
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chaitanyasaikrishnagubbala&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs
 
 <!--
 **chaitanyasaikrishnagubbala/chaitanyasaikrishnagubbala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
